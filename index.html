@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en" class="h-full">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/svg+xml" href="/Habix/favicon.svg" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" id="theme-color-meta" content="#FFFFFF" />
+    <title>Habix | Health Beyond the Scale</title>
+    <meta name="description" content="AI-powered personalized healthy lifestyle platform designed to help you build sustainable healthy habits beyond the scale." />
+    
+    <!-- Anti-white-flash inline theme loader -->
+    <script>
+      (function() {
+        try {
+          var saved = localStorage.getItem('habix_theme');
+          var isDark = saved === 'dark' || ((!saved || saved === 'system') && window.matchMedia('(prefers-color-scheme: dark)').matches);
+          if (isDark) {
+            document.documentElement.classList.add('dark');
+            document.documentElement.style.colorScheme = 'dark';
+            document.documentElement.style.backgroundColor = '#0B0B0C';
+          } else {
+            document.documentElement.classList.remove('dark');
+            document.documentElement.style.colorScheme = 'light';
+            document.documentElement.style.backgroundColor = '#FFFFFF';
+          }
+        } catch(e) {}
+      })();
+    </script>
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <script type="module" crossorigin src="/Habix/assets/index-1KRkLUzO.js"></script>
+    <link rel="stylesheet" crossorigin href="/Habix/assets/index-UTbmGm93.css">
+  </head>
+  <body class="h-full font-sans antialiased selection:bg-[#34C759] selection:text-white overflow-x-hidden">
+    <div id="root" class="h-full"></div>
+  </body>
+</html>
+
+
+
